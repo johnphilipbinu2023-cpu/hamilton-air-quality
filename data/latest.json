@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-30 09:17 UTC",
- "pm25_time": "2026-12-30 03:00 EST",
- "aqhi_time": "2026-12-30 03:00 EST",
+ "updated_utc": "2026-12-30 19:24 UTC",
+ "pm25_time": "2026-12-30 14:00 EST",
+ "aqhi_time": "2026-12-30 14:00 EST",
  "forecast_labels": [
-  "Wednesday, 3:00 am",
-  "Tuesday night",
+  "Wednesday, 2:00 pm",
   "Wednesday",
-  "Wednesday night"
+  "Wednesday night",
+  "Thursday"
  ],
  "stations": {
   "Barrie": {
@@ -24,7 +24,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -64,14 +64,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
   "Brantford": {
    "slug": "brantford",
-   "pm25": 2.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -91,12 +91,12 @@
   },
   "Burlington": {
    "slug": "burlington",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
@@ -120,7 +120,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
@@ -131,7 +131,7 @@
   },
   "Cornwall": {
    "slug": "cornwall",
-   "pm25": 1.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -184,14 +184,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
   },
   "Guelph": {
    "slug": "guelph",
-   "pm25": 1.0,
+   "pm25": 2.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -211,16 +211,16 @@
   },
   "Hamilton Downtown": {
    "slug": "hamilton-downtown",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
-     "aqhi": 3,
+     "aqhi": 2,
      "category": "Low"
     },
     {
@@ -231,16 +231,16 @@
   },
   "Hamilton Mountain": {
    "slug": "hamilton-mountain",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
-     "aqhi": 3,
+     "aqhi": 2,
      "category": "Low"
     },
     {
@@ -251,16 +251,16 @@
   },
   "Hamilton West": {
    "slug": "hamilton-west",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
-     "aqhi": 3,
+     "aqhi": 2,
      "category": "Low"
     },
     {
@@ -304,7 +304,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -324,7 +324,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -344,14 +344,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
   "Mississauga": {
    "slug": "mississauga",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -364,8 +364,8 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
@@ -384,7 +384,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -411,12 +411,12 @@
   },
   "Oakville": {
    "slug": "oakville",
-   "pm25": 2.0,
+   "pm25": 1.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
@@ -431,7 +431,7 @@
   },
   "Oshawa": {
    "slug": "oshawa",
-   "pm25": 1.0,
+   "pm25": 2.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -444,14 +444,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
   },
   "Ottawa Downtown": {
    "slug": "ottawa-downtown",
-   "pm25": 1.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -524,7 +524,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -540,7 +540,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
@@ -551,20 +551,20 @@
   },
   "Sault Ste. Marie": {
    "slug": "sault-ste-marie",
-   "pm25": 2.0,
+   "pm25": 10.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
+     "aqhi": 3,
+     "category": "Low"
+    },
+    {
+     "aqhi": 3,
+     "category": "Low"
+    },
+    {
      "aqhi": 2,
-     "category": "Low"
-    },
-    {
-     "aqhi": 3,
-     "category": "Low"
-    },
-    {
-     "aqhi": 3,
      "category": "Low"
     }
    ]
@@ -576,7 +576,7 @@
    "category": "Low",
    "forecast": [
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     },
     {
@@ -611,8 +611,8 @@
   },
   "Thunder Bay": {
    "slug": "thunder-bay",
-   "pm25": 17.0,
-   "aqhi": 2,
+   "pm25": 12.0,
+   "aqhi": 3,
    "category": "Low",
    "forecast": [
     {
@@ -620,7 +620,7 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
+     "aqhi": 2,
      "category": "Low"
     },
     {
@@ -644,14 +644,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 2,
+     "aqhi": 3,
      "category": "Low"
     }
    ]
   },
   "Toronto Downtown": {
    "slug": "toronto-downtown",
-   "pm25": 2.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -664,14 +664,14 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
   "Toronto East": {
    "slug": "toronto-east",
-   "pm25": 2.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -684,8 +684,8 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
@@ -704,33 +704,13 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
+     "aqhi": 4,
+     "category": "Moderate"
     }
    ]
   },
   "Toronto West": {
    "slug": "toronto-west",
-   "pm25": 2.0,
-   "aqhi": 2,
-   "category": "Low",
-   "forecast": [
-    {
-     "aqhi": 3,
-     "category": "Low"
-    },
-    {
-     "aqhi": 3,
-     "category": "Low"
-    },
-    {
-     "aqhi": 3,
-     "category": "Low"
-    }
-   ]
-  },
-  "Windsor Downtown": {
-   "slug": "windsor-downtown",
    "pm25": 2.0,
    "aqhi": 3,
    "category": "Low",
@@ -749,9 +729,29 @@
     }
    ]
   },
+  "Windsor Downtown": {
+   "slug": "windsor-downtown",
+   "pm25": 3.0,
+   "aqhi": 3,
+   "category": "Low",
+   "forecast": [
+    {
+     "aqhi": 3,
+     "category": "Low"
+    },
+    {
+     "aqhi": 4,
+     "category": "Moderate"
+    },
+    {
+     "aqhi": 3,
+     "category": "Low"
+    }
+   ]
+  },
   "Windsor West": {
    "slug": "windsor-west",
-   "pm25": 2.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -760,12 +760,12 @@
      "category": "Low"
     },
     {
-     "aqhi": 3,
-     "category": "Low"
-    },
-    {
      "aqhi": 4,
      "category": "Moderate"
+    },
+    {
+     "aqhi": 3,
+     "category": "Low"
     }
    ]
   }
