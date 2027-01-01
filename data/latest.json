@@ -1,9 +1,9 @@
 {
- "updated_utc": "2027-01-01 01:22 UTC",
- "pm25_time": "2026-12-31 20:00 EST",
- "aqhi_time": "2026-12-31 20:00 EST",
+ "updated_utc": "2027-01-01 09:43 UTC",
+ "pm25_time": "2027-01-01 04:00 EST",
+ "aqhi_time": "2027-01-01 04:00 EST",
  "forecast_labels": [
-  "Thursday, 8:00 pm",
+  "Friday, 4:00 am",
   "Thursday night",
   "Friday",
   "Friday night"
@@ -11,8 +11,8 @@
  "stations": {
   "Barrie": {
    "slug": "barrie",
-   "pm25": 12.0,
-   "aqhi": 3,
+   "pm25": 13.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -31,7 +31,7 @@
   },
   "Belleville": {
    "slug": "belleville",
-   "pm25": 4.0,
+   "pm25": 10.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -51,7 +51,7 @@
   },
   "Brampton": {
    "slug": "brampton",
-   "pm25": 10.0,
+   "pm25": 16.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -71,8 +71,8 @@
   },
   "Brantford": {
    "slug": "brantford",
-   "pm25": 14.0,
-   "aqhi": 3,
+   "pm25": 12.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -91,8 +91,8 @@
   },
   "Burlington": {
    "slug": "burlington",
-   "pm25": 16.0,
-   "aqhi": 3,
+   "pm25": 14.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -111,7 +111,7 @@
   },
   "Chatham": {
    "slug": "chatham",
-   "pm25": 12.0,
+   "pm25": 18.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -131,7 +131,7 @@
   },
   "Cornwall": {
    "slug": "cornwall",
-   "pm25": 12.0,
+   "pm25": 15.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -151,7 +151,7 @@
   },
   "Dorset": {
    "slug": "dorset",
-   "pm25": 4.0,
+   "pm25": 11.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -171,7 +171,7 @@
   },
   "Grand Bend": {
    "slug": "grand-bend",
-   "pm25": 10.0,
+   "pm25": 20.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -191,8 +191,8 @@
   },
   "Guelph": {
    "slug": "guelph",
-   "pm25": 22.0,
-   "aqhi": 3,
+   "pm25": 15.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -211,7 +211,7 @@
   },
   "Hamilton Downtown": {
    "slug": "hamilton-downtown",
-   "pm25": 17.0,
+   "pm25": 13.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -231,8 +231,8 @@
   },
   "Hamilton Mountain": {
    "slug": "hamilton-mountain",
-   "pm25": 17.0,
-   "aqhi": 3,
+   "pm25": 13.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -251,7 +251,7 @@
   },
   "Hamilton West": {
    "slug": "hamilton-west",
-   "pm25": 19.0,
+   "pm25": 14.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -271,7 +271,7 @@
   },
   "Kingston": {
    "slug": "kingston",
-   "pm25": 4.0,
+   "pm25": 5.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -291,8 +291,8 @@
   },
   "Kitchener": {
    "slug": "kitchener",
-   "pm25": 19.0,
-   "aqhi": 3,
+   "pm25": 14.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -311,7 +311,7 @@
   },
   "London": {
    "slug": "london",
-   "pm25": 10.0,
+   "pm25": 12.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -331,8 +331,8 @@
   },
   "Milton": {
    "slug": "milton",
-   "pm25": 15.0,
-   "aqhi": 3,
+   "pm25": 16.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -351,8 +351,8 @@
   },
   "Mississauga": {
    "slug": "mississauga",
-   "pm25": 14.0,
-   "aqhi": 3,
+   "pm25": 16.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -371,7 +371,7 @@
   },
   "Newmarket": {
    "slug": "newmarket",
-   "pm25": 12.0,
+   "pm25": 21.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -391,7 +391,7 @@
   },
   "North Bay": {
    "slug": "north-bay",
-   "pm25": 4.0,
+   "pm25": 3.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -411,7 +411,7 @@
   },
   "Oakville": {
    "slug": "oakville",
-   "pm25": 15.0,
+   "pm25": 18.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -431,8 +431,8 @@
   },
   "Oshawa": {
    "slug": "oshawa",
-   "pm25": 8.0,
-   "aqhi": 2,
+   "pm25": 18.0,
+   "aqhi": 3,
    "category": "Low",
    "forecast": [
     {
@@ -451,8 +451,8 @@
   },
   "Ottawa Downtown": {
    "slug": "ottawa-downtown",
-   "pm25": 10.0,
-   "aqhi": 3,
+   "pm25": 15.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -471,7 +471,7 @@
   },
   "Parry Sound": {
    "slug": "parry-sound",
-   "pm25": 4.0,
+   "pm25": 11.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -491,8 +491,8 @@
   },
   "Peterborough": {
    "slug": "peterborough",
-   "pm25": 14.0,
-   "aqhi": 3,
+   "pm25": 12.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -511,7 +511,7 @@
   },
   "Port Stanley": {
    "slug": "port-stanley",
-   "pm25": 9.0,
+   "pm25": 6.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -571,7 +571,7 @@
   },
   "St. Catharines": {
    "slug": "st-catharines",
-   "pm25": 12.0,
+   "pm25": 9.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -611,8 +611,8 @@
   },
   "Thunder Bay": {
    "slug": "thunder-bay",
-   "pm25": 2.0,
-   "aqhi": 1,
+   "pm25": 1.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -631,7 +631,7 @@
   },
   "Tiverton": {
    "slug": "tiverton",
-   "pm25": 9.0,
+   "pm25": 19.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
@@ -651,7 +651,7 @@
   },
   "Toronto Downtown": {
    "slug": "toronto-downtown",
-   "pm25": 17.0,
+   "pm25": 18.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -671,7 +671,7 @@
   },
   "Toronto East": {
    "slug": "toronto-east",
-   "pm25": 21.0,
+   "pm25": 17.0,
    "aqhi": 3,
    "category": "Low",
    "forecast": [
@@ -692,8 +692,8 @@
   "Toronto North": {
    "slug": "toronto-north",
    "pm25": 21.0,
-   "aqhi": 4,
-   "category": "Moderate",
+   "aqhi": 3,
+   "category": "Low",
    "forecast": [
     {
      "aqhi": 4,
@@ -711,9 +711,9 @@
   },
   "Toronto West": {
    "slug": "toronto-west",
-   "pm25": 14.0,
-   "aqhi": 4,
-   "category": "Moderate",
+   "pm25": 20.0,
+   "aqhi": 3,
+   "category": "Low",
    "forecast": [
     {
      "aqhi": 4,
@@ -731,8 +731,8 @@
   },
   "Windsor Downtown": {
    "slug": "windsor-downtown",
-   "pm25": 16.0,
-   "aqhi": 3,
+   "pm25": 20.0,
+   "aqhi": 2,
    "category": "Low",
    "forecast": [
     {
@@ -751,7 +751,7 @@
   },
   "Windsor West": {
    "slug": "windsor-west",
-   "pm25": 16.0,
+   "pm25": 20.0,
    "aqhi": 2,
    "category": "Low",
    "forecast": [
